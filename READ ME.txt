@@ -1,0 +1,73 @@
+=========================================================================
+Project Name: Steam Game Analysis & Recommendation System
+Course Code : AIDM 7360
+=========================================================================
+
+[1] FILE DESCRIPTION
+-------------------------------------------------------------------------
+This submission folder contains the following three files required to run the system:
+
+1. AIDM_7360_project.py
+   - The backend logic script. Contains core algorithms, SQL generation, and report templates.
+   
+2. games.db
+   - The SQLite database file containing the Steam game dataset.
+
+3. streamlit_app.ipynb  <-- [ENTRY POINT]
+   - The Google Colab Notebook.
+   - Contains the frontend UI code and startup commands.
+   - Please open this file to run the project.
+
+[2] HOW TO RUN (Step-by-Step Guide)
+-------------------------------------------------------------------------
+To ensure the file paths work correctly, please follow these steps strictly using Google Colab.
+
+STEP 1: Google Drive Setup
+   1. Go to your Google Drive (My Drive).
+   2. Create a new folder named exactly:  AIDM_7360_project
+      (Note: Please ensure the name matches exactly to avoid path errors)
+   3. Upload the following two files into this folder:
+      - AIDM_7360_project.py
+      - games.db
+
+STEP 2: Open the Notebook
+   1. Upload the third file (streamlit_app.ipynb) to Google Colab or your Drive.
+   2. Open `streamlit_app.ipynb` using Google Colab.
+
+STEP 3: Execute
+   1. In the Colab menu, click "Runtime" -> "Run all" (or press Ctrl+F9).
+   2. You will be asked to grant permission to mount Google Drive. Please click "Connect to Google Drive".
+      (This is required to read the database and backend script).
+
+STEP 4: Access the App
+   1. Scroll to the bottom of the notebook.
+   2. Wait for the system to initialize (about 30 seconds).
+   3. Look for a line starting with "🚀 CLICK THIS LINK...".
+   4. Click the provided URL (e.g., https://xxxx-xx-xx.ngrok-free.app).
+   5. The Steam Analysis System will open in a new browser tab.
+
+[3] SYSTEM FEATURES
+-------------------------------------------------------------------------
+Once the web app is open, you can use the sidebar menu to navigate:
+
+1. 🔍 Filter Dashboard
+   - Filter games by Genre, Visual Style, Price, Review Score, etc.
+   - View interactive charts of positive ratings.
+   - Select a game to generate an instant analysis report.
+
+2. 📑 Analysis Report
+   - Search for a specific game by name (e.g., "Elden Ring").
+   - Generate a comprehensive text report including "Developer Card", "Value Analysis", and "Buying Advice".
+
+3. 🛠️ Database Admin
+   - Perform CRUD operations: Add new games, Update prices, or Delete records.
+
+[4] TROUBLESHOOTING
+-------------------------------------------------------------------------
+- Issue: "FileNotFoundError" or "No module named..."
+  - Solution: Please verify that the folder in your Google Drive is named "AIDM_7360_project" and contains both the .py and .db files.
+
+- Issue: The Ngrok link shows an error or 404.
+  - Solution: Stop the execution in Colab (Runtime -> Interrupt execution) and click "Run all" again to restart the tunnel.
+
+=========================================================================
